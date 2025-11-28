@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apricus Gastrobar Design System
+   Elegant seaside dining - warm, premium, modern
+   All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Apricus Brand Colors */
+    --apricus-orange: 18 80% 42%;        /* #D35400 */
+    --apricus-orange-light: 22 85% 55%;  /* Lighter tint */
+    --apricus-orange-dark: 16 75% 35%;   /* Darker shade */
+    
+    --warm-beige: 28 65% 90%;            /* #F7E8D8 */
+    --off-white: 38 75% 96%;             /* #FFF8F2 */
+    --charcoal: 0 0% 12%;                /* #1F1F1F */
+    --gold-accent: 44 35% 60%;           /* #C8A96A */
+    
+    /* Semantic Design System */
+    --background: 38 75% 96%;            /* Off-white */
+    --foreground: 0 0% 12%;              /* Charcoal */
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 12%;
+
+    --primary: 18 80% 42%;               /* Apricus Orange */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 28 65% 90%;             /* Warm Beige */
+    --secondary-foreground: 0 0% 12%;
+
+    --muted: 28 45% 85%;
+    --muted-foreground: 0 0% 35%;
+
+    --accent: 44 35% 60%;                /* Gold */
+    --accent-foreground: 0 0% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 28 35% 80%;
+    --input: 28 35% 85%;
+    --ring: 18 80% 42%;
+
+    --radius: 0.75rem;
+    
+    /* Premium gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--apricus-orange)) 0%, hsl(var(--apricus-orange-light)) 100%);
+    --gradient-warm: linear-gradient(180deg, hsl(var(--off-white)) 0%, hsl(var(--warm-beige)) 100%);
+    --gradient-seaside: linear-gradient(135deg, hsl(200 45% 85%) 0%, hsl(var(--off-white)) 50%, hsl(var(--warm-beige)) 100%);
+    
+    /* Elegant shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(var(--apricus-orange) / 0.2);
+    --shadow-warm: 0 5px 20px -5px hsl(var(--charcoal) / 0.1);
+    --shadow-premium: 0 20px 40px -15px hsl(var(--charcoal) / 0.15);
+    
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 8%;               /* Dark charcoal */
+    --foreground: 38 75% 96%;            /* Off-white */
+
+    --card: 0 0% 10%;
+    --card-foreground: 38 75% 96%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 38 75% 96%;
+
+    --primary: 22 85% 55%;               /* Lighter orange for dark mode */
+    --primary-foreground: 0 0% 8%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 38 75% 96%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 44 45% 70%;                /* Lighter gold for dark mode */
+    --accent-foreground: 0 0% 8%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 38 75% 96%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 22 85% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+  
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary/20 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary/30;
+  }
+}
+
+@layer components {
+  /* Hero text effects */
+  .hero-text {
+    @apply bg-gradient-to-r from-charcoal via-primary to-charcoal bg-clip-text text-transparent;
+  }
+  
+  /* Elegant card hover */
+  .card-elegant {
+    @apply bg-card rounded-xl shadow-warm hover:shadow-premium transition-all duration-300 hover:-translate-y-1;
+  }
+  
+  /* Premium button variants */
+  .btn-apricus {
+    @apply bg-primary text-primary-foreground px-8 py-3 rounded-lg font-medium tracking-wide;
+    @apply hover:bg-primary/90 hover:scale-105 transition-all duration-300;
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .btn-elegant {
+    @apply bg-transparent border-2 border-primary text-primary px-8 py-3 rounded-lg font-medium;
+    @apply hover:bg-primary hover:text-primary-foreground transition-all duration-300;
+  }
+  
+  /* Text animations */
+  .fade-up {
+    @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+  }
+  
+  .fade-up.visible {
+    @apply opacity-100 translate-y-0;
+  }
+  
+  /* Parallax container */
+  .parallax {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+}

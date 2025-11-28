@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Apricus Gastrobar - Fine Dining by the Sea | Puerto de la Duquesa</title>
+    <meta name="title" content="Apricus Gastrobar - Fine Dining by the Sea | Puerto de la Duquesa" />
+    <meta name="description" content="Experience exceptional Mediterranean fusion cuisine at Apricus Gastrobar in Puerto de la Duquesa. Where every dish is a ray of sunshine. Book your table today!" />
+    <meta name="keywords" content="restaurant, gastrobar, Mediterranean cuisine, Puerto de la Duquesa, Manilva, fine dining, seaside dining, fusion cuisine, cocktails, terrace dining" />
+    <meta name="author" content="Apricus Gastrobar" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:url" content="https://apricusgastrobar.com/" />
+    <meta property="og:title" content="Apricus Gastrobar - Fine Dining by the Sea" />
+    <meta property="og:description" content="Experience exceptional Mediterranean fusion cuisine with beautiful views of Puerto de la Duquesa. Where every dish is a ray of sunshine." />
+    <meta property="og:image" content="https://apricusgastrobar.com/terrace-view.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Apricus Gastrobar" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="restaurant:contact_info:street_address" content="Plaza Chanquete 1, Local 2" />
+    <meta property="restaurant:contact_info:locality" content="Puerto de la Duquesa, Manilva" />
+    <meta property="restaurant:contact_info:postal_code" content="29692" />
+    <meta property="restaurant:contact_info:country_name" content="Spain" />
+    <meta property="restaurant:contact_info:phone_number" content="+34 643 791 679" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://apricusgastrobar.com/" />
+    <meta name="twitter:title" content="Apricus Gastrobar - Fine Dining by the Sea" />
+    <meta name="twitter:description" content="Experience exceptional Mediterranean fusion cuisine with beautiful views of Puerto de la Duquesa." />
+    <meta name="twitter:image" content="https://apricusgastrobar.com/terrace-view.png" />
+    
+    <!-- Additional SEO -->
+    <meta name="geo.region" content="ES-MA" />
+    <meta name="geo.placename" content="Manilva, Málaga, Spain" />
+    <meta name="geo.position" content="36.469850;-5.176637" />
+    <meta name="ICBM" content="36.469850, -5.176637" />
+    
+    <!-- Favicon and Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://www.google.com" />
+    <link rel="preconnect" href="https://wa.me" />
+    
+    <!-- DNS Prefetch -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="//www.google.com" />
+    
+    <!-- Fonts with display=swap for better performance -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Apricus Gastrobar",
+      "description": "Experience exceptional Mediterranean fusion cuisine with beautiful views of Puerto de la Duquesa. Where every dish is a ray of sunshine.",
+      "url": "https://apricusgastrobar.com",
+      "telephone": "+34 643 791 679",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plaza Chanquete 1, Local 2",
+        "addressLocality": "Puerto de la Duquesa, Manilva",
+        "postalCode": "29692",
+        "addressCountry": "ES"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.469850,
+        "longitude": -5.176637
+      },
+      "openingHours": [
+        "Mo 09:00-23:00",
+        "We 09:00-23:00",
+        "Th 09:00-23:00",
+        "Fr 09:00-23:00",
+        "Sa 09:00-23:00",
+        "Su 09:00-23:00"
+      ],
+      "servesCuisine": ["Mediterranean", "Fusion"],
+      "priceRange": "€€",
+      "image": "https://apricusgastrobar.com/terrace-view.png",
+      "logo": "https://apricusgastrobar.com/logo-backgroundwhite.png",
+      "sameAs": [
+        "https://instagram.com/apricus.gastrobar",
+        "https://wa.me/34643791679"
+      ],
+      "hasMenu": "https://apricusgastrobar.com/menu.pdf",
+      "acceptsReservations": true,
+      "paymentAccepted": ["Cash", "Credit Card"],
+      "currenciesAccepted": "EUR"
+    }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

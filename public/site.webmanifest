@@ -1,0 +1,31 @@
+{
+  "name": "Apricus Gastrobar",
+  "short_name": "Apricus",
+  "description": "Experience exceptional Mediterranean fusion cuisine with beautiful views of Puerto de la Duquesa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d4af37",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["food", "restaurant", "dining"],
+  "lang": "en",
+  "scope": "/",
+  "prefer_related_applications": false
+}
